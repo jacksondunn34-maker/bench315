@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-18",
-  "tr": null,
+  "date": "2026-12-19",
+  "tr": 94,
   "sleepHrs": null,
   "sleepScore": null,
-  "restingHR": null,
-  "color": "red",
-  "fetchedAt": "2026-12-18T17:58:28.924219Z"
+  "restingHR": 90.0,
+  "color": "green",
+  "fetchedAt": "2026-12-19T17:27:26.943649Z"
 }
